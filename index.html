@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Life Decision Advisor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Smart Career Decision Advisor</h1>
+    <p>Answer a few questions to get personalized career guidance.</p>
+
+    <form id="decisionForm">
+      <label>What is your main interest?</label>
+      <select id="interest">
+        <option value="tech">Technology</option>
+        <option value="art">Art & Design</option>
+        <option value="business">Business</option>
+      </select>
+
+      <label>What is your strongest skill?</label>
+      <select id="skill">
+        <option value="logic">Problem Solving</option>
+        <option value="creativity">Creativity</option>
+        <option value="communication">Communication</option>
+      </select>
+
+      <label>Preferred work style?</label>
+      <select id="work">
+        <option value="remote">Remote</option>
+        <option value="office">Office</option>
+        <option value="flexible">Flexible</option>
+      </select>
+
+      <button type="button" onclick="calculateResult()">Get Recommendation</button>
+    </form>
+
+    <div id="result" class="result-box"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
